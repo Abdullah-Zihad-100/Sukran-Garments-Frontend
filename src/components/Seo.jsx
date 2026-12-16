@@ -6,7 +6,7 @@ const DEFAULT_DESCRIPTION =
   "Sukran Garments থেকে কিনুন সেরা মানের শাড়ি, থ্রি-পিস ও সালোয়ার কামিজ, সারাদেশে হোম ডেলিভারি।";
 const DEFAULT_IMAGE =
   "https://sukrangarments.com/sukran_garments_logo_with_name.png";
-const SITE_URL = "https://sukran-garments.vercel";
+const SITE_URL = "https://www.sukrangarments.com";
 
 <meta
   property="og:image"

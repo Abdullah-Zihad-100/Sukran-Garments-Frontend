@@ -311,16 +311,22 @@ export default function ProductDetail() {
       
 
       // Facebook Pixel — Purchase event track
-      if (window.fbq) {
-        window.fbq("track", "Purchase", {
-          content_ids: [String(product._id)],
-          content_name: product.name,
-          content_type: "product",
-          value: Number(totalPrice),
-          currency: "BDT",
-          num_items: Number(totalQuantity),
-        });
-      }
+   window.fbq(
+     "track",
+     "Purchase",
+     {
+       content_ids: [String(product._id)],
+       content_name: product.name,
+       content_type: "product",
+       value: Number(totalPrice),
+       currency: "BDT",
+       num_items: Number(totalQuantity),
+     },
+     {
+       eventID: String(completedOrder._id),
+     },
+   );
+   
 
       setLeadSaved(false);
       setForm({ customerName: "", phone: "", address: "" });
